@@ -1,256 +1,245 @@
+total_won = 0
+
 def question1():
-
-  print(" In what year did the Great October Socialist Revolution take place? ")
-  print("1917")
-  print("1233")
-  print("1982")
-  print("1923")
-  print()
-  print()
-  print()
-
-
-  answer= input("Please enter the option you think is correct: ")
-
-  if (answer== "A"):
-    print("Correct!")
+    print("Question 1: In what year did the Great October Socialist Revolution take place?")
+    print("A. 1917")
+    print("B. 1233")
+    print("C. 1982")
+    print("D. 1923")
     print()
-    print()
+    answer = input("Please enter your choice (A, B, C, or D): ").upper()
     print()
 
-
-
-
-  else :
-    print("You need to work hard")
-
-    print()
-    print()
-    print()
-    return
+    if answer == "A":
+        global total_won
+        total_won += 100
+        print("Correct! You won 100 rupees.")
+        print(f"Total won so far: {total_won} rupees.")
+        print("Next question:")
+        print()
+        return True
+    else:
+        print("Sorry, that's incorrect. Better luck next time!")
+        print(f"You won a total of {total_won} rupees.")
+        return False
 
 def question2():
-
-
-
-  print("Which country has the highest life expectancy?")
-  print("Hong Kong")
-  print("nepal")
-  print("India")
-  print("Denmark")
-
-  answer= input("Please enter the option you think is correct: ")
-
-  if (answer== "A"):
-    print("Correct!")
+    print("Question 2: Which country has the highest life expectancy?")
+    print("A. Hong Kong")
+    print("B. Nepal")
+    print("C. India")
+    print("D. Denmark")
     print()
-    print()
+    answer = input("Please enter your choice (A, B, C, or D): ").upper()
     print()
 
-  else :
-    print("You need to work hard")
-    print()
-    print()
-    print()
+    if answer == "A":
+        global total_won
+        total_won += 1000
+        print("Correct! You won 1000 rupees.")
+        print(f"Total won so far: {total_won} rupees.")
+        print("Next question:")
+        print()
+        return True
+    else:
+        print("Sorry, that's incorrect. Better luck next time!")
+        print(f"You won a total of {total_won} rupees.")
+        return False
 
 def question3():
-
-
-  print("What is the color of the Sky")
-  print("Pink")
-  print("Brown")
-  print("Black")
-  print("Green")
-
-  answer= input("Please enter the option you think is correct: ")
-
-  if (answer== "C"):
-    print("Correct!")
+    print("Question 3: What is the color of the sky on a clear day?")
+    print("A. Blue")
+    print("B. Pink")
+    print("C. Brown")
+    print("D. Black")
     print()
-    print()
+    answer = input("Please enter your choice (A, B, C, or D): ").upper()
     print()
 
-  else :
-    print("You need to work hard")
-    print()
-    print()
-    print()
-
+    if answer == "A":
+        global total_won
+        total_won += 10000
+        print("Correct! You won 10000 rupees.")
+        print(f"Total won so far: {total_won} rupees.")
+        print("Next question:")
+        print()
+        return True
+    else:
+        print("Sorry, that's incorrect. Better luck next time!")
+        print(f"You won a total of {total_won} rupees.")
+        return False
 
 def question4():
-
-
-  print("Favourite place to visit")
-  print("Hong Kong")
-  print("nepal")
-  print("India")
-  print("Denmark")
-
-  answer= input("Please enter the option you think is correct: ")
-
-  if (answer== "C"):
-    print("Correct!")
+    print("Question 4: What is your favourite place to visit?")
+    print("A. Hong Kong")
+    print("B. Nepal")
+    print("C. India")
+    print("D. Denmark")
     print()
-    print()
+    answer = input("Please enter your choice (A, B, C, or D): ").upper()
     print()
 
-  else :
-    print("You need to work hard")
-    print()
-    print()
-    print()
+    if answer == "C":
+        global total_won
+        total_won += 100000
+        print("Correct! You won 100000 rupees.")
+        print(f"Total won so far: {total_won} rupees.")
+        print("Next question:")
+        print()
+        return True
+    else:
+        print("Sorry, that's incorrect. Better luck next time!")
+        print(f"You won a total of {total_won} rupees.")
+        return False
 
 def question5():
-
-
-  print(" What is the largest lake in the world? ")
-  print("Baikal")
-  print("Death sea")
-  print("Nile")
-  print("Chile")
-
-  answer= input("Please enter the option you think is correct: ")
-
-  if (answer== "A"):
-    print("Correct!")
+    print("Question 5: What is the largest lake in the world by volume?")
+    print("A. Baikal")
+    print("B. Caspian Sea")
+    print("C. Superior")
+    print("D. Victoria")
     print()
-    print()
+    answer = input("Please enter your choice (A, B, C, or D): ").upper()
     print()
 
-  else :
-    print("You need to work hard")
-    print()
-    print()
-    print()
+    if answer == "A":
+        global total_won
+        total_won += 1000000
+        print("Correct! You won 1000000 rupees.")
+        print(f"Total won so far: {total_won} rupees.")
+        print("Next question:")
+        print()
+        return True
+    else:
+        print("Sorry, that's incorrect. Better luck next time!")
+        print(f"You won a total of {total_won} rupees.")
+        return False
 
 def question6():
-
-
-  print(" Which planet in the solar system is known as the “Red Planet”?")
-  print("Venus")
-  print("Earth")
-  print("Mars")
-  print("Chile")
-
-  answer= input("Please enter the option you think is correct: ")
-
-  if (answer== "C"):
-    print("Correct!")
+    print("Question 6: Which planet in the solar system is known as the 'Red Planet'?")
+    print("A. Venus")
+    print("B. Earth")
+    print("C. Mars")
+    print("D. Jupiter")
     print()
-    print()
+    answer = input("Please enter your choice (A, B, C, or D): ").upper()
     print()
 
-  else :
-    print("You need to work hard")
-    print()
-    print()
-    print()
+    if answer == "C":
+        global total_won
+        total_won += 10000000
+        print("Correct! You won 10000000 rupees.")
+        print(f"Total won so far: {total_won} rupees.")
+        print("Next question:")
+        print()
+        return True
+    else:
+        print("Sorry, that's incorrect. Better luck next time!")
+        print(f"You won a total of {total_won} rupees.")
+        return False
 
 def question7():
-
-
-  print(" Who wrote the novel “War and Peace”? ")
-  print("Nehru")
-  print("Leo Tolstoy")
-  print("Ivan Turgenev")
-  print("Anton Chekhov")
-
-  answer= input("Please enter the option you think is correct: ")
-
-  if (answer== "B"):
-    print("Correct!")
+    print("Question 7: Who wrote the novel 'War and Peace'?")
+    print("A. Nehru")
+    print("B. Leo Tolstoy")
+    print("C. Ivan Turgenev")
+    print("D. Anton Chekhov")
     print()
-    print()
+    answer = input("Please enter your choice (A, B, C, or D): ").upper()
     print()
 
-  else :
-    print("You need to work hard")
-    print()
-    print()
-    print()
-
+    if answer == "B":
+        global total_won
+        total_won += 100000000
+        print("Correct! You won 100000000 rupees.")
+        print(f"Total won so far: {total_won} rupees.")
+        print("Next question:")
+        print()
+        return True
+    else:
+        print("Sorry, that's incorrect. Better luck next time!")
+        print(f"You won a total of {total_won} rupees.")
+        return False
 
 def question8():
-
-
-  print("What gas is used to extinguish fires?")
-  print("Hydrogen")
-  print("Carbon Dioxide")
-  print("Oxygen")
-  print("Argon")
-
-  answer= input("Please enter the option you think is correct: ")
-
-  if (answer== "B"):
-    print("Correct!")
+    print("Question 8: What gas is used to extinguish fires?")
+    print("A. Hydrogen")
+    print("B. Carbon Dioxide")
+    print("C. Oxygen")
+    print("D. Argon")
     print()
-    print()
+    answer = input("Please enter your choice (A, B, C, or D): ").upper()
     print()
 
-  else :
-    print("You need to work hard")
-    print()
-    print()
-    print()
-
+    if answer == "B":
+        global total_won
+        total_won += 1000000000
+        print("Correct! You won 1000000000 rupees.")
+        print(f"Total won so far: {total_won} rupees.")
+        print("Next question:")
+        print()
+        return True
+    else:
+        print("Sorry, that's incorrect. Better luck next time!")
+        print(f"You won a total of {total_won} rupees.")
+        return False
 
 def question9():
-
-
-  print(" Entomology is the science that studies: ")
-  print("Insects")
-  print("Chromosomes")
-  print("Humans")
-  print("Fishes")
-
-  answer= input("Please enter the option you think is correct: ")
-
-  if (answer== "A"):
-    print("Correct!")
+    print("Question 9: Entomology is the science that studies:")
+    print("A. Insects")
+    print("B. Chromosomes")
+    print("C. Humans")
+    print("D. Fishes")
     print()
-    print()
+    answer = input("Please enter your choice (A, B, C, or D): ").upper()
     print()
 
-  else :
-    print("You need to work hard")
-    print()
-    print()
-    print()
-
-
+    if answer == "A":
+        global total_won
+        total_won += 10000000000
+        print("Correct! You won 10000000000 rupees.")
+        print(f"Total won so far: {total_won} rupees.")
+        print("Next question:")
+        print()
+        return True
+    else:
+        print("Sorry, that's incorrect. Better luck next time!")
+        print(f"You won a total of {total_won} rupees.")
+        return False
 
 def question10():
-
-
-  print(" In which century the Mona Lisa was painted? ")
-  print("15")
-  print("16")
-  print("11")
-  print("20")
-
-  answer= input("Please enter the option you think is correct: ")
-
-  if (answer== "B"):
-    print("Correct!")
+    print("Question 10: In which century was the Mona Lisa painted?")
+    print("A. 15th")
+    print("B. 16th")
+    print("C. 11th")
+    print("D. 20th")
     print()
-    print()
+    answer = input("Please enter your choice (A, B, C, or D): ").upper()
     print()
 
-  else :
-    print("You need to work hard")
-    print()
-    print()
-    print()
+    if answer == "B":
+        global total_won
+        total_won += 100000000000
+        print("Correct! You won 100000000000 rupees.")
+        print(f"Total won so far: {total_won} rupees.")
+        return True
+    else:
+        print("Sorry, that's incorrect. Better luck next time!")
+        print(f"You won a total of {total_won} rupees.")
+        return False
 
-question1()
-question2()
-question3()
-question4()
-question5()
-question6()
-question7()
-question8()
-question9()
-question10()
+# Main quiz logic
+print("Welcome to the Enhanced MCQ Quiz!")
+print()
 
-print("End")
+questions = [question1, question2, question3, question4, question5, question6, question7, question8, question9, question10]
+
+for q in questions:
+    if not q():
+        break
+else:
+    print("Congratulations! You completed the quiz.")
+    print(f"You won a total of {total_won} rupees.")
+
+print()
+print("Thank you for playing!")
