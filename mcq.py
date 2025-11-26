@@ -34,7 +34,75 @@ if x == "A":
 
         if x == "A":
             print("Correct! You won 1000000 rupees.")
-            print("Congratulations! You completed the quiz.")
+            print("Next question:")
+            print()
+
+            print("Question 4: What is the capital of France?")
+            print("A. Paris")
+            print("B. London")
+            print("C. Berlin")
+            print("D. Rome")
+            x = input("Please enter your choice (A, B, C, or D): ").upper()
+
+            if x == "A":
+                print("Correct! You won 10000000 rupees.")
+                print("Next question:")
+                print()
+
+                print("Question 5: Which planet is known as the Red Planet?")
+                print("A. Mars")
+                print("B. Venus")
+                print("C. Jupiter")
+                print("D. Saturn")
+                x = input("Please enter your choice (A, B, C, or D): ").upper()
+
+                if x == "A":
+                    print("Correct! You won 100000000 rupees.")
+                    print("Next question:")
+                    print()
+
+                    print("Question 6: Who wrote Romeo and Juliet?")
+                    print("A. Shakespeare")
+                    print("B. Dickens")
+                    print("C. Austen")
+                    print("D. Hemingway")
+                    x = input("Please enter your choice (A, B, C, or D): ").upper()
+
+                    if x == "A":
+                        print("Correct! You won 1000000000 rupees.")
+                        print("Next question:")
+                        print()
+
+                        print("Question 7: What is 2 + 2?")
+                        print("A. 4")
+                        print("B. 3")
+                        print("C. 5")
+                        print("D. 6")
+                        x = input("Please enter your choice (A, B, C, or D): ").upper()
+
+                        if x == "A":
+                            print("Correct! You won 10000000000 rupees.")
+                            print("Congratulations! You completed the quiz.")
+                        elif x in ["B", "C", "D"]:
+                            print("Sorry, that's incorrect. Better luck next time!")
+                        else:
+                            print("Invalid option. Please enter A, B, C, or D.")
+
+                    elif x in ["B", "C", "D"]:
+                        print("Sorry, that's incorrect. Better luck next time!")
+                    else:
+                        print("Invalid option. Please enter A, B, C, or D.")
+
+                elif x in ["B", "C", "D"]:
+                    print("Sorry, that's incorrect. Better luck next time!")
+                else:
+                    print("Invalid option. Please enter A, B, C, or D.")
+
+            elif x in ["B", "C", "D"]:
+                print("Sorry, that's incorrect. Better luck next time!")
+            else:
+                print("Invalid option. Please enter A, B, C, or D.")
+
         elif x in ["B", "C", "D"]:
             print("Sorry, that's incorrect. Better luck next time!")
         else:
